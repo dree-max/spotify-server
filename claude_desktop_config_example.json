@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "Unc Spotify Agent": {
+      "command": "node",
+      "args": ["c:\\Users\\Ivan Driwale\\Documents\\Cline\\MCP\\spotify-server\\spotify-server\\build\\index.js"],
+      "cwd": "c:\\Users\\Ivan Driwale\\Documents\\Cline\\MCP\\spotify-server\\spotify-server"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "spotify-server",
+  "version": "0.1.0",
+  "description": "My Personal Spotify music agent playing whatever i want",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "ts-node --esm --experimental-specifier-resolution=node src/index.ts",
+    "prepare": "npm run build",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "dotenv": "^16.4.5",
+    "spotify-web-api-node": "^5.0.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@types/spotify-web-api-node": "^5.0.11",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.3"
+  }
+}
